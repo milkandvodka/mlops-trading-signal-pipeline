@@ -1,0 +1,9 @@
+2026-07-04 12:48:58,077 | INFO | Job start
+2026-07-04 12:48:58,078 | INFO | Config loaded and validated: seed=42 window=5 version=v1
+2026-07-04 12:48:58,078 | INFO | Random seed set: 42
+2026-07-04 12:48:58,114 | INFO | Detected and normalized fully quoted CSV records
+2026-07-04 12:48:58,124 | INFO | Rows loaded: 10000
+2026-07-04 12:48:58,124 | INFO | Computing rolling mean: window=5 min_periods=5
+2026-07-04 12:48:58,125 | INFO | Generating binary signal for 9996 eligible rows; excluded_initial_rows=4
+2026-07-04 12:48:58,129 | INFO | Metrics summary: {"latency_ms": 52, "metric": "signal_rate", "rows_processed": 10000, "seed": 42, "status": "success", "value": 0.4991, "version": "v1"}
+2026-07-04 12:48:58,129 | INFO | Job end: status=success
